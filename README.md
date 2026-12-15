@@ -1,98 +1,264 @@
-<!-- ===================== HERO BANNER ===================== -->
-<h1 align="center">Hi 👋, I'm Kema Sai Venkata Yasaswi</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F72585&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;B.Tech+Student+at+JNTUK+%F0%9F%8E%93;Web+Developer+in+the+Making+%F0%9F%92%BB;Building+websites+that+solve+real+problems+%F0%9F%8C%86" alt="Typing SVG" />
-</p>
+<!-- ===================================================== -->
+<!--             KEMA SAI VENKATA YASASWI                  -->
+<!--                 GITHUB PROFILE                        -->
+<!-- ===================================================== -->
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Ongole-ff4d6d?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Role-Student-7aa2f7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Education-B.Tech%20%7C%20JNTUK-bb9af7?style=for-the-badge" />
-</p>
+<div align="center">
 
----
+# 👋 Hi, I'm KEMA SAI VENKATA YASASWI
 
-<!-- ===================== ABOUT ME ===================== -->
-## 🧠 About Me
+### 💻 Web Developer | Computer Science Student
 
-- 🎓 B.Tech student at **JNTUK**, based in **Ongole**
-- 💻 Aspiring **Full Stack Developer** who loves **website building**
-- 🎯 Goal: sharpen my FSD and web development skills and become a professional Full Stack / Web Developer
-- 🌆 Building **NAGARSETU**, a platform that brings community problems together in one place
-- 😄 Fun fact: I'm always funny and love making people happy!
+**Building Modern Web Experiences & Real-World Applications**
 
----
-
-<!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
-
-**Languages**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Databases**
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
----
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-## 🚀 Featured Projects
-
-### 🌆 NAGARSETU
-Connects all community problems in a single, flexible website. Citizens can **track the status of their complaints**, and an **AI-powered complaint feature** helps them report issues easily.
-
-<!-- Update the link below to the exact repository URL of NAGARSETU -->
-🔗 [View on GitHub](https://github.com/yasaswi523155-lost)
-
----
-
-<!-- ===================== GITHUB STATS ===================== -->
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yasaswi523155-lost&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswi523155-lost&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yasaswi523155-lost&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<!-- ===================== CURRENTLY LEARNING ===================== -->
-## 📚 Currently Learning
-
-- 🌐 HTML
-- 🎨 CSS
-- ⚡ JavaScript
-
----
-
-<!-- ===================== CONNECT ===================== -->
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="mailto:yasaswi523155@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<p>
   <a href="https://github.com/yasaswi523155-lost">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
-  <!-- Add LinkedIn later:
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
+  <a href="https://www.linkedin.com/in/kema-yasaswi-653597456/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:yasaswi523155@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
+</div>
+
+---
+
+## 🚀 About Me
+
+I am a passionate **Web Developer** and final-year Computer Science Engineering student who enjoys creating modern websites and developing practical software solutions.
+
+- 🎓 B.Tech – Computer Science and Engineering
+- 🏫 PACE Institute of Technology and Sciences
+- 📅 2023 – 2027
+- 📊 CGPA: 7.96/10
+- 📍 Prakasam, Andhra Pradesh, India
+- 💡 Interested in Full Stack Development and Artificial Intelligence
+- 🌱 Continuously learning and building real-world applications
+- 🤝 Open to internships, open-source contributions and collaboration opportunities.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,js,mysql" />
 </p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" />
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### 📚 Currently Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+</p>
+
+---
+
+## 💼 Featured Projects
+
+### 01. 🚗 NEXUS
+**Intelligent Road Safety and Accident Prevention System**
+
+NEXUS is an intelligent road-safety system designed to improve driver safety, monitor road conditions, detect potential accident risks and generate emergency alerts.
+
+**Key Features**
+- Driver Drowsiness Detection
+- Vehicle Tracking
+- Gantry Sensing
+- Accident Detection
+- Road Risk Analysis
+- Emergency Alerts
+- Privacy and Telemetry Monitoring
+
+**My Contributions**
+- Frontend dashboard development
+- Python backend development
+- Camera-based drowsiness detection
+- Sensor simulation modules
+- Overall system integration
+
+**Technology Stack**
+
+`Python` `FastAPI` `OpenCV` `MediaPipe` `HTML` `CSS` `JavaScript`
+
+<p>
+<a href="https://github.com/yasaswi523155-lost/NEXUS.v.1">
+<img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+---
+
+### 02. 🌐 NAGARSETU
+**Multi-Service Citizen Support Platform**
+
+NAGARSETU is a citizen-focused platform connecting people with local administration and community support services through a centralized digital platform.
+
+**Key Features**
+- Civic Issue Reporting
+- Blood Donation
+- Food Donation
+- Medicine Donation
+- Emergency Help
+- Volunteer Network
+- Scam Reporting
+- AI Assistance
+- Impact Rewards
+
+**My Contributions**
+- Frontend development
+- Backend development
+- Database integration
+- User authentication
+- Admin dashboard development
+- Overall project integration
+
+**Technology Stack**
+
+`React.js` `JavaScript` `Supabase`
+
+<p>
+<a href="https://github.com/yasaswi523155-lost/NAGARSETU-">
+<img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+---
+
+### 03. 📸 Sri Lakshmi Digital Studio
+**Professional Photography and Studio Website**
+
+A professional website developed for Sri Lakshmi Digital Studio to showcase photography work, wedding photography, studio services, photo galleries and customer enquiries.
+
+**Key Features**
+- Photography Portfolio
+- Wedding Photography Showcase
+- Studio Services
+- Photo Gallery
+- Customer Enquiry Section
+- Admin Dashboard
+- Media Upload Functionality
+
+**My Contributions**
+- Frontend design and development
+- Responsive layouts
+- Photography gallery development
+- Admin dashboard
+- Media upload functionality
+- Database integration
+- Overall website development
+
+**Technology Stack**
+
+`HTML` `CSS` `JavaScript` `React.js` `Supabase`
+
+<p>
+<a href="https://github.com/yasaswi523155-lost/SLS-VTM">
+<img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology – Computer Science and Engineering**
+
+PACE Institute of Technology and Sciences
+
+| Details | Information |
+|---|---|
+| Degree | B.Tech |
+| Branch | CSE |
+| Duration | 2023–2027 |
+| CGPA | 7.96/10 |
+| Graduation | Expected 2027 |
+
+---
+
+## 🎯 Areas of Interest
+
+- 🌐 Web Development
+- 💻 Full Stack Development
+- 🤖 Artificial Intelligence
+- 🚀 Building Real-World Projects
+- 🧩 Problem Solving
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yasaswi523155-lost&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+
+</div>
+
+---
+
+## 🤝 Let's Collaborate
+
+I am interested in collaborating on:
+
+- Open-Source Projects
+- Team Projects
+- Internship Opportunities
+- Entry-Level Software Development Opportunities
+
+Feel free to connect with me!
+
+---
+
+## 📬 Connect With Me
+
+<p align="center">
+<a href="mailto:yasaswi523155@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://wa.me/919491721761">
+<img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/kema-yasaswi-653597456/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/yasaswi523155-lost">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+---
+
+<div align="center">
+
+### 💡 Fun Fact
+
+**I love transforming creative ideas into practical applications through code.**
+
+⭐ Thanks for visiting my GitHub profile!
+
+**Let's Build Something Amazing Together!**
+
+</div>
